@@ -1,0 +1,13 @@
+# Python Data Automation
+
+Hands-on lessons for automating data workflows with Python.
+
+| Lesson | Topic |
+|--------|-------|
+| [01 - API to Excel](lesson-01-api-to-excel/) | Fetch data from an API and export it to Excel |
+
+## Setup
+
+1. Create a virtual environment: `python -m venv .venv`
+2. Activate it (Windows): `.venv\Scripts\activate`
+3. Install a lesson's requirements: `pip install -r lesson-01-api-to-excel/requirements.txt`
