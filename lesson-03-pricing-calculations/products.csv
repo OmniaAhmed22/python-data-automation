@@ -1,0 +1,4 @@
+product,currency,unit_price,freight_per_unit,duty_rate,fixed_cost_per_unit,selling_price,target_margin,min_margin
+Blood pressure monitor,USD,25,1.5,0.10,40,2100,0.35,0.20
+Surgical gloves (box),CNY,40,2,0.05,10,420,0.30,0.15
+Ultrasound gel,EUR,6,0.4,0.05,15,600,0.30,0.20
