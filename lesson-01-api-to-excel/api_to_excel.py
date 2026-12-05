@@ -24,7 +24,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-DEFAULT_URL = "https://jsonplaceholder.typicode.com/users"
+DEFAULT_URL = "https://jsonplaceholder.cypress.io/users"
 
 
 # ---------- 1) طلب البيانات ----------
